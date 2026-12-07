@@ -10,11 +10,30 @@
 
 ---
 
+## Recruiter quick tour (5 minutes)
+
+**[Launch the live dashboard](https://global-climate-intelligence.onrender.com/)** — a free instance can take longer to open after inactivity.
+
+1. **Project Guide:** Review the key findings, architecture and walkthrough.
+2. **Overview:** Explore 15 country-level survey indicators; the source contains aggregate percentages, not individual survey records.
+3. **Experiments:** Compare 11 treatment arms against control and review uncertainty, multiplicity and missingness.
+4. **Strategy simulator:** Explore **hypothetical** budget scenarios and behavioral guardrails.
+5. **AI Data Analyst:** Choose **Local templates** and ask *Which strategies improve sharing?* (no API key needed).
+6. **Evidence workflow:** Examine multiple supporting SQL queries.
+
+### Featured analytical finding
+
+For the **NegativeEmotions** arm, sharing among non-missing SHAREcc observations was **10.69 percentage points higher** than in control. The WEPTcc task score was **0.51 points lower**. Sharing-outcome missingness differed: **28.94% treatment** versus **23.17% control**. These are observed-case contrasts, **not validated intention-to-treat causal effects**. The project pairs a sharing KPI with a behavioral guardrail and missingness checks instead of maximizing one metric.
+
+**Technology:** Python · Pandas · SQL/SQLite · SciPy · Scikit-learn · Streamlit · Plotly · Docker · GitHub Actions. Text-to-SQL is optional and requires external LLM credentials; local SQL templates work without them.
+
+---
+
 Independent portfolio project using UNDP Peoples’ Climate Vote 2024 aggregate survey data (https://peoplesclimate.vote/data-center). This is not a submission for the original coursework.
 
 ## Run
 Python 3.10+. From the project root: `pip install -r requirements.txt`, `python src/build.py`, `python -m unittest discover -s tests`.
-SQLite is included in Python. No server required. The source workbook is included for local reproducibility; check the source redistribution terms before publishing it publicly.
+SQLite is included in Python. No server required. The source workbook is NOT included in the public repository; rebuild the local SQLite database only after obtaining the original workbook from its source and reviewing its terms.
 
 ## Data model and metrics
 Fact grain: country × question × response × education × age. Response IDs are question-specific. Missing percentages remain NULL. Age and education are separate breakdowns, not joint observations. Global is a separate aggregate, not a country. Rapid energy support is the sum of Very quickly and Somewhat quickly (QID 10), only when both values exist. Strong support is Very quickly. Age gap is 18–35 minus 60+ in percentage points; only complete country pairs are ranked by absolute gap. Percentages are rounded survey estimates, not respondent counts. Country means are unweighted and not global population estimates.
