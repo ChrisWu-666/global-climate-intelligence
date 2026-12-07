@@ -1,0 +1,646 @@
+country,age,education,grain,rapid_support_pct,strong_support_pct
+Afghanistan,18 to 35,All Education,age,50.0,39.0
+Afghanistan,36 to 59,All Education,age,40.0,31.0
+Afghanistan,60 plus,All Education,age,,
+Afghanistan,All Ages,12 to 19,education,57.0,42.0
+Afghanistan,All Ages,20 or over,education,,
+Afghanistan,All Ages,All Education,overall,48.0,37.0
+Afghanistan,All Ages,Never Attended,education,45.0,35.0
+Afghanistan,All Ages,Under 12,education,50.0,38.0
+Afghanistan,Under 18,All Education,age,,
+Algeria,18 to 35,All Education,age,73.0,49.0
+Algeria,36 to 59,All Education,age,70.0,52.0
+Algeria,60 plus,All Education,age,,
+Algeria,All Ages,12 to 19,education,72.0,52.0
+Algeria,All Ages,20 or over,education,,
+Algeria,All Ages,All Education,overall,70.0,51.0
+Algeria,All Ages,Never Attended,education,,
+Algeria,All Ages,Under 12,education,,
+Algeria,Under 18,All Education,age,,
+Argentina,18 to 35,All Education,age,72.0,24.0
+Argentina,36 to 59,All Education,age,77.0,28.0
+Argentina,60 plus,All Education,age,68.0,24.0
+Argentina,All Ages,12 to 19,education,71.0,25.0
+Argentina,All Ages,20 or over,education,76.0,31.0
+Argentina,All Ages,All Education,overall,73.0,27.0
+Argentina,All Ages,Never Attended,education,,
+Argentina,Under 18,All Education,age,,
+Australia,18 to 35,All Education,age,71.0,42.0
+Australia,36 to 59,All Education,age,69.0,43.0
+Australia,60 plus,All Education,age,64.0,40.0
+Australia,All Ages,12 to 19,education,66.0,40.0
+Australia,All Ages,20 or over,education,73.0,46.0
+Australia,All Ages,All Education,overall,69.0,44.0
+Australia,All Ages,Under 12,education,,
+Australia,Under 18,All Education,age,,
+Bangladesh,18 to 35,All Education,age,71.0,56.0
+Bangladesh,36 to 59,All Education,age,73.0,54.0
+Bangladesh,60 plus,All Education,age,,
+Bangladesh,All Ages,12 to 19,education,75.0,59.0
+Bangladesh,All Ages,20 or over,education,,
+Bangladesh,All Ages,All Education,overall,71.0,56.0
+Bangladesh,All Ages,Never Attended,education,,
+Bangladesh,All Ages,Under 12,education,61.0,49.0
+Bangladesh,Under 18,All Education,age,,
+Barbados,18 to 35,All Education,age,,
+Barbados,36 to 59,All Education,age,,
+Barbados,60 plus,All Education,age,,
+Barbados,All Ages,12 to 19,education,,
+Barbados,All Ages,20 or over,education,,
+Barbados,All Ages,All Education,overall,76.0,40.0
+Barbados,All Ages,Under 12,education,,
+Barbados,Under 18,All Education,age,,
+Benin,18 to 35,All Education,age,52.0,33.0
+Benin,36 to 59,All Education,age,50.0,35.0
+Benin,60 plus,All Education,age,,
+Benin,All Ages,12 to 19,education,65.0,43.0
+Benin,All Ages,20 or over,education,,
+Benin,All Ages,All Education,overall,50.0,33.0
+Benin,All Ages,Never Attended,education,43.0,30.0
+Benin,All Ages,Under 12,education,48.0,30.0
+Benin,Under 18,All Education,age,,
+Bhutan,18 to 35,All Education,age,83.0,47.0
+Bhutan,36 to 59,All Education,age,85.0,51.0
+Bhutan,60 plus,All Education,age,,
+Bhutan,All Ages,12 to 19,education,84.0,46.0
+Bhutan,All Ages,20 or over,education,,
+Bhutan,All Ages,All Education,overall,85.0,49.0
+Bhutan,All Ages,Never Attended,education,84.0,50.0
+Bhutan,All Ages,Under 12,education,86.0,51.0
+Bhutan,Under 18,All Education,age,,
+Brazil,18 to 35,All Education,age,83.0,58.0
+Brazil,36 to 59,All Education,age,80.0,64.0
+Brazil,60 plus,All Education,age,,
+Brazil,All Ages,12 to 19,education,84.0,60.0
+Brazil,All Ages,20 or over,education,84.0,65.0
+Brazil,All Ages,All Education,overall,82.0,61.0
+Brazil,All Ages,Never Attended,education,,
+Brazil,All Ages,Under 12,education,,
+Brazil,Under 18,All Education,age,,
+Burkina Faso,18 to 35,All Education,age,63.0,43.0
+Burkina Faso,36 to 59,All Education,age,69.0,50.0
+Burkina Faso,60 plus,All Education,age,,
+Burkina Faso,All Ages,12 to 19,education,,
+Burkina Faso,All Ages,20 or over,education,,
+Burkina Faso,All Ages,All Education,overall,65.0,46.0
+Burkina Faso,All Ages,Never Attended,education,67.0,48.0
+Burkina Faso,All Ages,Under 12,education,,
+Burkina Faso,Under 18,All Education,age,,
+Cambodia,18 to 35,All Education,age,78.0,38.0
+Cambodia,36 to 59,All Education,age,74.0,43.0
+Cambodia,60 plus,All Education,age,,
+Cambodia,All Ages,12 to 19,education,77.0,42.0
+Cambodia,All Ages,20 or over,education,,
+Cambodia,All Ages,All Education,overall,76.0,41.0
+Cambodia,All Ages,Never Attended,education,,
+Cambodia,All Ages,Under 12,education,77.0,45.0
+Cambodia,Under 18,All Education,age,,
+Canada,18 to 35,All Education,age,66.0,29.0
+Canada,36 to 59,All Education,age,61.0,30.0
+Canada,60 plus,All Education,age,67.0,33.0
+Canada,All Ages,12 to 19,education,62.0,25.0
+Canada,All Ages,20 or over,education,67.0,33.0
+Canada,All Ages,All Education,overall,64.0,30.0
+Canada,All Ages,Never Attended,education,,
+Canada,All Ages,Under 12,education,,
+Canada,Under 18,All Education,age,,
+China,18 to 35,All Education,age,79.0,23.0
+China,36 to 59,All Education,age,78.0,26.0
+China,60 plus,All Education,age,82.0,28.0
+China,All Ages,12 to 19,education,80.0,26.0
+China,All Ages,20 or over,education,,
+China,All Ages,All Education,overall,80.0,25.0
+China,All Ages,Never Attended,education,,
+China,All Ages,Under 12,education,,
+China,Under 18,All Education,age,,
+Colombia,18 to 35,All Education,age,67.0,29.0
+Colombia,36 to 59,All Education,age,65.0,28.0
+Colombia,60 plus,All Education,age,55.0,20.0
+Colombia,All Ages,12 to 19,education,65.0,28.0
+Colombia,All Ages,20 or over,education,68.0,32.0
+Colombia,All Ages,All Education,overall,64.0,26.0
+Colombia,All Ages,Never Attended,education,,
+Colombia,All Ages,Under 12,education,62.0,22.0
+Colombia,Under 18,All Education,age,,
+Comoros (the),18 to 35,All Education,age,,
+Comoros (the),36 to 59,All Education,age,,
+Comoros (the),60 plus,All Education,age,,
+Comoros (the),All Ages,12 to 19,education,,
+Comoros (the),All Ages,20 or over,education,,
+Comoros (the),All Ages,All Education,overall,76.0,51.0
+Comoros (the),All Ages,Never Attended,education,,
+Comoros (the),All Ages,Under 12,education,,
+Comoros (the),Under 18,All Education,age,,
+Czechia,18 to 35,All Education,age,,
+Czechia,36 to 59,All Education,age,,
+Czechia,60 plus,All Education,age,,
+Czechia,All Ages,12 to 19,education,,
+Czechia,All Ages,20 or over,education,,
+Czechia,All Ages,All Education,overall,52.0,15.0
+Czechia,All Ages,Under 12,education,,
+Czechia,Under 18,All Education,age,,
+Côte d'Ivoire,18 to 35,All Education,age,56.0,35.0
+Côte d'Ivoire,36 to 59,All Education,age,57.0,42.0
+Côte d'Ivoire,60 plus,All Education,age,,
+Côte d'Ivoire,All Ages,12 to 19,education,53.0,32.0
+Côte d'Ivoire,All Ages,20 or over,education,,
+Côte d'Ivoire,All Ages,All Education,overall,55.0,36.0
+Côte d'Ivoire,All Ages,Never Attended,education,49.0,37.0
+Côte d'Ivoire,All Ages,Under 12,education,60.0,38.0
+Côte d'Ivoire,Under 18,All Education,age,,
+Democratic Republic of the Congo,18 to 35,All Education,age,60.0,41.0
+Democratic Republic of the Congo,36 to 59,All Education,age,60.0,43.0
+Democratic Republic of the Congo,60 plus,All Education,age,,
+Democratic Republic of the Congo,All Ages,12 to 19,education,61.0,42.0
+Democratic Republic of the Congo,All Ages,20 or over,education,,
+Democratic Republic of the Congo,All Ages,All Education,overall,59.0,41.0
+Democratic Republic of the Congo,All Ages,Never Attended,education,,
+Democratic Republic of the Congo,All Ages,Under 12,education,57.0,39.0
+Democratic Republic of the Congo,Under 18,All Education,age,,
+Dominican Republic (the),18 to 35,All Education,age,57.0,21.0
+Dominican Republic (the),36 to 59,All Education,age,61.0,22.0
+Dominican Republic (the),60 plus,All Education,age,,
+Dominican Republic (the),All Ages,12 to 19,education,59.0,20.0
+Dominican Republic (the),All Ages,20 or over,education,66.0,26.0
+Dominican Republic (the),All Ages,All Education,overall,59.0,21.0
+Dominican Republic (the),All Ages,Never Attended,education,,
+Dominican Republic (the),All Ages,Under 12,education,,
+Dominican Republic (the),Under 18,All Education,age,,
+Ecuador,18 to 35,All Education,age,69.0,25.0
+Ecuador,36 to 59,All Education,age,74.0,32.0
+Ecuador,60 plus,All Education,age,,
+Ecuador,All Ages,12 to 19,education,73.0,29.0
+Ecuador,All Ages,20 or over,education,70.0,29.0
+Ecuador,All Ages,All Education,overall,73.0,31.0
+Ecuador,All Ages,Never Attended,education,,
+Ecuador,All Ages,Under 12,education,77.0,36.0
+Ecuador,Under 18,All Education,age,,
+Egypt,18 to 35,All Education,age,87.0,65.0
+Egypt,36 to 59,All Education,age,85.0,67.0
+Egypt,60 plus,All Education,age,,
+Egypt,All Ages,12 to 19,education,84.0,62.0
+Egypt,All Ages,20 or over,education,90.0,66.0
+Egypt,All Ages,All Education,overall,84.0,64.0
+Egypt,All Ages,Never Attended,education,81.0,67.0
+Egypt,All Ages,Under 12,education,,
+Egypt,Under 18,All Education,age,,
+El Salvador,18 to 35,All Education,age,63.0,20.0
+El Salvador,36 to 59,All Education,age,68.0,20.0
+El Salvador,60 plus,All Education,age,,
+El Salvador,All Ages,12 to 19,education,67.0,19.0
+El Salvador,All Ages,20 or over,education,83.0,31.0
+El Salvador,All Ages,All Education,overall,63.0,18.0
+El Salvador,All Ages,Never Attended,education,,
+El Salvador,All Ages,Under 12,education,57.0,16.0
+El Salvador,Under 18,All Education,age,,
+Ethiopia,18 to 35,All Education,age,81.0,40.0
+Ethiopia,36 to 59,All Education,age,81.0,39.0
+Ethiopia,60 plus,All Education,age,,
+Ethiopia,All Ages,12 to 19,education,,
+Ethiopia,All Ages,20 or over,education,,
+Ethiopia,All Ages,All Education,overall,81.0,39.0
+Ethiopia,All Ages,Never Attended,education,80.0,33.0
+Ethiopia,All Ages,Under 12,education,82.0,42.0
+Ethiopia,Under 18,All Education,age,,
+Fiji,18 to 35,All Education,age,63.0,46.0
+Fiji,36 to 59,All Education,age,65.0,43.0
+Fiji,60 plus,All Education,age,,
+Fiji,All Ages,12 to 19,education,64.0,43.0
+Fiji,All Ages,20 or over,education,66.0,46.0
+Fiji,All Ages,All Education,overall,64.0,44.0
+Fiji,All Ages,Never Attended,education,,
+Fiji,Under 18,All Education,age,,
+France,18 to 35,All Education,age,74.0,32.0
+France,36 to 59,All Education,age,76.0,37.0
+France,60 plus,All Education,age,73.0,31.0
+France,All Ages,12 to 19,education,72.0,32.0
+France,All Ages,20 or over,education,78.0,36.0
+France,All Ages,All Education,overall,74.0,33.0
+France,All Ages,Never Attended,education,,
+France,Under 18,All Education,age,,
+Germany,18 to 35,All Education,age,84.0,31.0
+Germany,36 to 59,All Education,age,71.0,31.0
+Germany,60 plus,All Education,age,76.0,34.0
+Germany,All Ages,12 to 19,education,73.0,30.0
+Germany,All Ages,20 or over,education,81.0,35.0
+Germany,All Ages,All Education,overall,76.0,32.0
+Germany,All Ages,Under 12,education,,
+Germany,Under 18,All Education,age,,
+Ghana,18 to 35,All Education,age,75.0,54.0
+Ghana,36 to 59,All Education,age,80.0,61.0
+Ghana,60 plus,All Education,age,,
+Ghana,All Ages,12 to 19,education,78.0,58.0
+Ghana,All Ages,20 or over,education,,
+Ghana,All Ages,All Education,overall,78.0,57.0
+Ghana,All Ages,Never Attended,education,69.0,46.0
+Ghana,All Ages,Under 12,education,,
+Ghana,Under 18,All Education,age,,
+Global,18 to 35,All Education,age,73.0,42.0
+Global,36 to 59,All Education,age,71.0,41.0
+Global,60 plus,All Education,age,71.0,43.0
+Global,All Ages,12 to 19,education,73.0,43.0
+Global,All Ages,20 or over,education,74.0,43.0
+Global,All Ages,All Education,overall,71.0,41.0
+Global,All Ages,Never Attended,education,69.0,42.0
+Global,All Ages,Under 12,education,69.0,41.0
+Global,Under 18,All Education,age,75.0,38.0
+Greece,18 to 35,All Education,age,,
+Greece,36 to 59,All Education,age,,
+Greece,60 plus,All Education,age,,
+Greece,All Ages,12 to 19,education,,
+Greece,All Ages,20 or over,education,,
+Greece,All Ages,All Education,overall,79.0,55.0
+Greece,All Ages,Never Attended,education,,
+Greece,All Ages,Under 12,education,,
+Greece,Under 18,All Education,age,,
+Guatemala,18 to 35,All Education,age,64.0,22.0
+Guatemala,36 to 59,All Education,age,60.0,21.0
+Guatemala,60 plus,All Education,age,67.0,21.0
+Guatemala,All Ages,12 to 19,education,62.0,19.0
+Guatemala,All Ages,20 or over,education,,
+Guatemala,All Ages,All Education,overall,64.0,23.0
+Guatemala,All Ages,Never Attended,education,,
+Guatemala,All Ages,Under 12,education,66.0,25.0
+Guatemala,Under 18,All Education,age,,
+Haiti,18 to 35,All Education,age,86.0,70.0
+Haiti,36 to 59,All Education,age,85.0,72.0
+Haiti,60 plus,All Education,age,,
+Haiti,All Ages,12 to 19,education,88.0,75.0
+Haiti,All Ages,20 or over,education,,
+Haiti,All Ages,All Education,overall,86.0,71.0
+Haiti,All Ages,Never Attended,education,82.0,65.0
+Haiti,All Ages,Under 12,education,86.0,72.0
+Haiti,Under 18,All Education,age,,
+Honduras,18 to 35,All Education,age,63.0,16.0
+Honduras,36 to 59,All Education,age,69.0,18.0
+Honduras,60 plus,All Education,age,,
+Honduras,All Ages,12 to 19,education,63.0,22.0
+Honduras,All Ages,20 or over,education,,
+Honduras,All Ages,All Education,overall,63.0,16.0
+Honduras,All Ages,Never Attended,education,,
+Honduras,All Ages,Under 12,education,65.0,12.0
+Honduras,Under 18,All Education,age,,
+India,18 to 35,All Education,age,77.0,56.0
+India,36 to 59,All Education,age,75.0,50.0
+India,60 plus,All Education,age,,
+India,All Ages,12 to 19,education,78.0,59.0
+India,All Ages,20 or over,education,,
+India,All Ages,All Education,overall,76.0,54.0
+India,All Ages,Never Attended,education,68.0,47.0
+India,All Ages,Under 12,education,,
+India,Under 18,All Education,age,,
+Indonesia,18 to 35,All Education,age,54.0,19.0
+Indonesia,36 to 59,All Education,age,55.0,19.0
+Indonesia,60 plus,All Education,age,,
+Indonesia,All Ages,12 to 19,education,54.0,17.0
+Indonesia,All Ages,20 or over,education,,
+Indonesia,All Ages,All Education,overall,55.0,19.0
+Indonesia,All Ages,Never Attended,education,,
+Indonesia,All Ages,Under 12,education,57.0,21.0
+Indonesia,Under 18,All Education,age,,
+Iran (Islamic Republic of),18 to 35,All Education,age,80.0,58.0
+Iran (Islamic Republic of),36 to 59,All Education,age,81.0,65.0
+Iran (Islamic Republic of),60 plus,All Education,age,,
+Iran (Islamic Republic of),All Ages,12 to 19,education,80.0,62.0
+Iran (Islamic Republic of),All Ages,20 or over,education,81.0,61.0
+Iran (Islamic Republic of),All Ages,All Education,overall,78.0,60.0
+Iran (Islamic Republic of),All Ages,Never Attended,education,,
+Iran (Islamic Republic of),All Ages,Under 12,education,,
+Iran (Islamic Republic of),Under 18,All Education,age,,
+Iraq,18 to 35,All Education,age,43.0,24.0
+Iraq,36 to 59,All Education,age,34.0,18.0
+Iraq,60 plus,All Education,age,,
+Iraq,All Ages,12 to 19,education,47.0,23.0
+Iraq,All Ages,20 or over,education,,
+Iraq,All Ages,All Education,overall,43.0,23.0
+Iraq,All Ages,Never Attended,education,,
+Iraq,All Ages,Under 12,education,43.0,23.0
+Iraq,Under 18,All Education,age,,
+Italy,18 to 35,All Education,age,,
+Italy,36 to 59,All Education,age,93.0,52.0
+Italy,60 plus,All Education,age,83.0,40.0
+Italy,All Ages,12 to 19,education,89.0,46.0
+Italy,All Ages,20 or over,education,,
+Italy,All Ages,All Education,overall,89.0,48.0
+Italy,All Ages,Never Attended,education,,
+Italy,All Ages,Under 12,education,,
+Italy,Under 18,All Education,age,,
+Japan,18 to 35,All Education,age,,
+Japan,36 to 59,All Education,age,67.0,40.0
+Japan,60 plus,All Education,age,65.0,44.0
+Japan,All Ages,12 to 19,education,64.0,42.0
+Japan,All Ages,20 or over,education,68.0,38.0
+Japan,All Ages,All Education,overall,65.0,40.0
+Japan,All Ages,Under 12,education,,
+Japan,Under 18,All Education,age,,
+Jordan,18 to 35,All Education,age,,
+Jordan,36 to 59,All Education,age,,
+Jordan,60 plus,All Education,age,,
+Jordan,All Ages,12 to 19,education,,
+Jordan,All Ages,20 or over,education,,
+Jordan,All Ages,All Education,overall,52.0,20.0
+Jordan,All Ages,Never Attended,education,,
+Jordan,All Ages,Under 12,education,,
+Jordan,Under 18,All Education,age,,
+Kenya,18 to 35,All Education,age,75.0,56.0
+Kenya,36 to 59,All Education,age,75.0,53.0
+Kenya,60 plus,All Education,age,,
+Kenya,All Ages,12 to 19,education,78.0,57.0
+Kenya,All Ages,20 or over,education,,
+Kenya,All Ages,All Education,overall,75.0,54.0
+Kenya,All Ages,Never Attended,education,,
+Kenya,All Ages,Under 12,education,74.0,50.0
+Kenya,Under 18,All Education,age,,
+Kyrgyzstan,18 to 35,All Education,age,74.0,56.0
+Kyrgyzstan,36 to 59,All Education,age,72.0,62.0
+Kyrgyzstan,60 plus,All Education,age,,
+Kyrgyzstan,All Ages,12 to 19,education,73.0,57.0
+Kyrgyzstan,All Ages,20 or over,education,80.0,66.0
+Kyrgyzstan,All Ages,All Education,overall,74.0,58.0
+Kyrgyzstan,All Ages,Never Attended,education,,
+Kyrgyzstan,Under 18,All Education,age,,
+Lao PDR,18 to 35,All Education,age,37.0,18.0
+Lao PDR,36 to 59,All Education,age,29.0,11.0
+Lao PDR,60 plus,All Education,age,,
+Lao PDR,All Ages,12 to 19,education,34.0,14.0
+Lao PDR,All Ages,20 or over,education,34.0,17.0
+Lao PDR,All Ages,All Education,overall,33.0,13.0
+Lao PDR,All Ages,Never Attended,education,,
+Lao PDR,All Ages,Under 12,education,36.0,15.0
+Lao PDR,Under 18,All Education,age,,
+Madagascar,18 to 35,All Education,age,49.0,35.0
+Madagascar,36 to 59,All Education,age,50.0,36.0
+Madagascar,60 plus,All Education,age,,
+Madagascar,All Ages,12 to 19,education,54.0,37.0
+Madagascar,All Ages,20 or over,education,,
+Madagascar,All Ages,All Education,overall,50.0,35.0
+Madagascar,All Ages,Never Attended,education,,
+Madagascar,All Ages,Under 12,education,52.0,38.0
+Madagascar,Under 18,All Education,age,,
+Mexico,18 to 35,All Education,age,86.0,39.0
+Mexico,36 to 59,All Education,age,83.0,42.0
+Mexico,60 plus,All Education,age,,
+Mexico,All Ages,12 to 19,education,83.0,37.0
+Mexico,All Ages,20 or over,education,83.0,42.0
+Mexico,All Ages,All Education,overall,83.0,38.0
+Mexico,All Ages,Never Attended,education,,
+Mexico,All Ages,Under 12,education,,
+Mexico,Under 18,All Education,age,,
+Morocco,18 to 35,All Education,age,39.0,31.0
+Morocco,36 to 59,All Education,age,39.0,33.0
+Morocco,60 plus,All Education,age,,
+Morocco,All Ages,12 to 19,education,42.0,31.0
+Morocco,All Ages,20 or over,education,51.0,37.0
+Morocco,All Ages,All Education,overall,38.0,31.0
+Morocco,All Ages,Never Attended,education,30.0,25.0
+Morocco,All Ages,Under 12,education,,
+Morocco,Under 18,All Education,age,,
+Mozambique,18 to 35,All Education,age,62.0,47.0
+Mozambique,36 to 59,All Education,age,75.0,53.0
+Mozambique,60 plus,All Education,age,,
+Mozambique,All Ages,12 to 19,education,66.0,47.0
+Mozambique,All Ages,20 or over,education,,
+Mozambique,All Ages,All Education,overall,68.0,49.0
+Mozambique,All Ages,Never Attended,education,68.0,50.0
+Mozambique,All Ages,Under 12,education,67.0,49.0
+Mozambique,Under 18,All Education,age,,
+Myanmar,18 to 35,All Education,age,64.0,46.0
+Myanmar,36 to 59,All Education,age,62.0,43.0
+Myanmar,60 plus,All Education,age,,
+Myanmar,All Ages,12 to 19,education,63.0,44.0
+Myanmar,All Ages,20 or over,education,,
+Myanmar,All Ages,All Education,overall,63.0,46.0
+Myanmar,All Ages,Never Attended,education,,
+Myanmar,All Ages,Under 12,education,61.0,45.0
+Myanmar,Under 18,All Education,age,,
+Nepal,18 to 35,All Education,age,76.0,62.0
+Nepal,36 to 59,All Education,age,73.0,60.0
+Nepal,60 plus,All Education,age,,
+Nepal,All Ages,12 to 19,education,78.0,65.0
+Nepal,All Ages,20 or over,education,,
+Nepal,All Ages,All Education,overall,74.0,61.0
+Nepal,All Ages,Never Attended,education,64.0,52.0
+Nepal,All Ages,Under 12,education,79.0,65.0
+Nepal,Under 18,All Education,age,,
+Nicaragua,18 to 35,All Education,age,70.0,26.0
+Nicaragua,36 to 59,All Education,age,78.0,30.0
+Nicaragua,60 plus,All Education,age,,
+Nicaragua,All Ages,12 to 19,education,72.0,26.0
+Nicaragua,All Ages,20 or over,education,,
+Nicaragua,All Ages,All Education,overall,73.0,28.0
+Nicaragua,All Ages,Never Attended,education,,
+Nicaragua,All Ages,Under 12,education,73.0,29.0
+Nicaragua,Under 18,All Education,age,,
+Niger (the),18 to 35,All Education,age,81.0,68.0
+Niger (the),36 to 59,All Education,age,78.0,63.0
+Niger (the),60 plus,All Education,age,,
+Niger (the),All Ages,12 to 19,education,,
+Niger (the),All Ages,20 or over,education,,
+Niger (the),All Ages,All Education,overall,79.0,66.0
+Niger (the),All Ages,Never Attended,education,78.0,64.0
+Niger (the),All Ages,Under 12,education,81.0,69.0
+Niger (the),Under 18,All Education,age,,
+Nigeria,18 to 35,All Education,age,89.0,67.0
+Nigeria,36 to 59,All Education,age,89.0,66.0
+Nigeria,60 plus,All Education,age,,
+Nigeria,All Ages,12 to 19,education,89.0,65.0
+Nigeria,All Ages,20 or over,education,86.0,61.0
+Nigeria,All Ages,All Education,overall,89.0,66.0
+Nigeria,All Ages,Never Attended,education,92.0,71.0
+Nigeria,All Ages,Under 12,education,87.0,64.0
+Nigeria,Under 18,All Education,age,,
+Pakistan,18 to 35,All Education,age,84.0,70.0
+Pakistan,36 to 59,All Education,age,88.0,77.0
+Pakistan,60 plus,All Education,age,,
+Pakistan,All Ages,12 to 19,education,87.0,72.0
+Pakistan,All Ages,20 or over,education,,
+Pakistan,All Ages,All Education,overall,86.0,72.0
+Pakistan,All Ages,Never Attended,education,84.0,72.0
+Pakistan,All Ages,Under 12,education,,
+Pakistan,Under 18,All Education,age,,
+Papua New Guinea,18 to 35,All Education,age,,
+Papua New Guinea,36 to 59,All Education,age,,
+Papua New Guinea,60 plus,All Education,age,,
+Papua New Guinea,All Ages,12 to 19,education,,
+Papua New Guinea,All Ages,20 or over,education,,
+Papua New Guinea,All Ages,All Education,overall,40.0,28.0
+Papua New Guinea,All Ages,Never Attended,education,,
+Papua New Guinea,All Ages,Under 12,education,,
+Papua New Guinea,Under 18,All Education,age,,
+Paraguay,18 to 35,All Education,age,69.0,29.0
+Paraguay,36 to 59,All Education,age,65.0,26.0
+Paraguay,60 plus,All Education,age,58.0,34.0
+Paraguay,All Ages,12 to 19,education,66.0,26.0
+Paraguay,All Ages,20 or over,education,,
+Paraguay,All Ages,All Education,overall,67.0,29.0
+Paraguay,All Ages,Never Attended,education,,
+Paraguay,All Ages,Under 12,education,68.0,30.0
+Paraguay,Under 18,All Education,age,,
+Peru,18 to 35,All Education,age,71.0,22.0
+Peru,36 to 59,All Education,age,70.0,21.0
+Peru,60 plus,All Education,age,,
+Peru,All Ages,12 to 19,education,68.0,19.0
+Peru,All Ages,20 or over,education,78.0,25.0
+Peru,All Ages,All Education,overall,71.0,21.0
+Peru,All Ages,Never Attended,education,,
+Peru,All Ages,Under 12,education,72.0,24.0
+Peru,Under 18,All Education,age,,
+Philippines (the),18 to 35,All Education,age,45.0,15.0
+Philippines (the),36 to 59,All Education,age,46.0,17.0
+Philippines (the),60 plus,All Education,age,,
+Philippines (the),All Ages,12 to 19,education,45.0,15.0
+Philippines (the),All Ages,20 or over,education,50.0,18.0
+Philippines (the),All Ages,All Education,overall,47.0,17.0
+Philippines (the),All Ages,Never Attended,education,,
+Philippines (the),All Ages,Under 12,education,,
+Philippines (the),Under 18,All Education,age,,
+Republic of Korea (the),18 to 35,All Education,age,79.0,24.0
+Republic of Korea (the),36 to 59,All Education,age,79.0,27.0
+Republic of Korea (the),60 plus,All Education,age,77.0,24.0
+Republic of Korea (the),All Ages,12 to 19,education,78.0,26.0
+Republic of Korea (the),All Ages,20 or over,education,78.0,24.0
+Republic of Korea (the),All Ages,All Education,overall,79.0,26.0
+Republic of Korea (the),All Ages,Never Attended,education,,
+Republic of Korea (the),All Ages,Under 12,education,,
+Republic of Korea (the),Under 18,All Education,age,,
+Romania,18 to 35,All Education,age,72.0,41.0
+Romania,36 to 59,All Education,age,72.0,40.0
+Romania,60 plus,All Education,age,59.0,35.0
+Romania,All Ages,12 to 19,education,69.0,43.0
+Romania,All Ages,20 or over,education,72.0,30.0
+Romania,All Ages,All Education,overall,69.0,40.0
+Romania,All Ages,Never Attended,education,,
+Romania,All Ages,Under 12,education,,
+Romania,Under 18,All Education,age,,
+Russian Federation (the),18 to 35,All Education,age,22.0,10.0
+Russian Federation (the),36 to 59,All Education,age,16.0,10.0
+Russian Federation (the),60 plus,All Education,age,11.0,4.0
+Russian Federation (the),All Ages,12 to 19,education,14.0,8.0
+Russian Federation (the),All Ages,20 or over,education,21.0,9.0
+Russian Federation (the),All Ages,All Education,overall,16.0,8.0
+Russian Federation (the),All Ages,Never Attended,education,,
+Russian Federation (the),All Ages,Under 12,education,,
+Samoa,18 to 35,All Education,age,61.0,41.0
+Samoa,36 to 59,All Education,age,69.0,51.0
+Samoa,60 plus,All Education,age,,
+Samoa,All Ages,12 to 19,education,64.0,45.0
+Samoa,All Ages,20 or over,education,64.0,43.0
+Samoa,All Ages,All Education,overall,65.0,45.0
+Samoa,All Ages,Never Attended,education,,
+Samoa,Under 18,All Education,age,,
+Saudi Arabia,18 to 35,All Education,age,69.0,47.0
+Saudi Arabia,36 to 59,All Education,age,76.0,54.0
+Saudi Arabia,60 plus,All Education,age,,
+Saudi Arabia,All Ages,12 to 19,education,74.0,53.0
+Saudi Arabia,All Ages,20 or over,education,75.0,52.0
+Saudi Arabia,All Ages,All Education,overall,75.0,53.0
+Saudi Arabia,All Ages,Never Attended,education,,
+Saudi Arabia,All Ages,Under 12,education,,
+Saudi Arabia,Under 18,All Education,age,,
+Solomon Islands,18 to 35,All Education,age,,
+Solomon Islands,36 to 59,All Education,age,,
+Solomon Islands,60 plus,All Education,age,,
+Solomon Islands,All Ages,12 to 19,education,,
+Solomon Islands,All Ages,20 or over,education,,
+Solomon Islands,All Ages,All Education,overall,71.0,47.0
+Solomon Islands,All Ages,Never Attended,education,,
+Solomon Islands,All Ages,Under 12,education,,
+Solomon Islands,Under 18,All Education,age,,
+South Africa,18 to 35,All Education,age,81.0,63.0
+South Africa,36 to 59,All Education,age,76.0,59.0
+South Africa,60 plus,All Education,age,,
+South Africa,All Ages,12 to 19,education,80.0,63.0
+South Africa,All Ages,20 or over,education,,
+South Africa,All Ages,All Education,overall,79.0,63.0
+South Africa,All Ages,Never Attended,education,,
+South Africa,All Ages,Under 12,education,,
+South Africa,Under 18,All Education,age,,
+Spain,18 to 35,All Education,age,76.0,47.0
+Spain,36 to 59,All Education,age,77.0,55.0
+Spain,60 plus,All Education,age,76.0,53.0
+Spain,All Ages,12 to 19,education,81.0,55.0
+Spain,All Ages,20 or over,education,78.0,56.0
+Spain,All Ages,All Education,overall,77.0,53.0
+Spain,All Ages,Never Attended,education,,
+Spain,All Ages,Under 12,education,,
+Spain,Under 18,All Education,age,,
+Sri Lanka,18 to 35,All Education,age,91.0,79.0
+Sri Lanka,36 to 59,All Education,age,89.0,80.0
+Sri Lanka,60 plus,All Education,age,,
+Sri Lanka,All Ages,12 to 19,education,89.0,79.0
+Sri Lanka,All Ages,20 or over,education,91.0,82.0
+Sri Lanka,All Ages,All Education,overall,87.0,78.0
+Sri Lanka,All Ages,Never Attended,education,,
+Sri Lanka,All Ages,Under 12,education,,
+Sri Lanka,Under 18,All Education,age,,
+Sudan (the),18 to 35,All Education,age,80.0,57.0
+Sudan (the),36 to 59,All Education,age,86.0,60.0
+Sudan (the),60 plus,All Education,age,,
+Sudan (the),All Ages,12 to 19,education,79.0,53.0
+Sudan (the),All Ages,20 or over,education,,
+Sudan (the),All Ages,All Education,overall,83.0,58.0
+Sudan (the),All Ages,Never Attended,education,87.0,61.0
+Sudan (the),All Ages,Under 12,education,,
+Sudan (the),Under 18,All Education,age,,
+Tanzania (the United Republic of),18 to 35,All Education,age,46.0,23.0
+Tanzania (the United Republic of),36 to 59,All Education,age,49.0,29.0
+Tanzania (the United Republic of),60 plus,All Education,age,,
+Tanzania (the United Republic of),All Ages,12 to 19,education,,
+Tanzania (the United Republic of),All Ages,20 or over,education,,
+Tanzania (the United Republic of),All Ages,All Education,overall,46.0,24.0
+Tanzania (the United Republic of),All Ages,Never Attended,education,,
+Tanzania (the United Republic of),All Ages,Under 12,education,44.0,21.0
+Tanzania (the United Republic of),Under 18,All Education,age,,
+Tunisia,18 to 35,All Education,age,68.0,59.0
+Tunisia,36 to 59,All Education,age,62.0,54.0
+Tunisia,60 plus,All Education,age,,
+Tunisia,All Ages,12 to 19,education,70.0,59.0
+Tunisia,All Ages,20 or over,education,,
+Tunisia,All Ages,All Education,overall,65.0,55.0
+Tunisia,All Ages,Never Attended,education,,
+Tunisia,All Ages,Under 12,education,,
+Tunisia,Under 18,All Education,age,,
+Uganda,18 to 35,All Education,age,60.0,50.0
+Uganda,36 to 59,All Education,age,57.0,44.0
+Uganda,60 plus,All Education,age,,
+Uganda,All Ages,12 to 19,education,57.0,44.0
+Uganda,All Ages,20 or over,education,,
+Uganda,All Ages,All Education,overall,58.0,47.0
+Uganda,All Ages,Never Attended,education,,
+Uganda,All Ages,Under 12,education,60.0,48.0
+Uganda,Under 18,All Education,age,,
+United Kingdom of Great Britain and Northern Ireland (the),18 to 35,All Education,age,86.0,43.0
+United Kingdom of Great Britain and Northern Ireland (the),36 to 59,All Education,age,75.0,38.0
+United Kingdom of Great Britain and Northern Ireland (the),60 plus,All Education,age,68.0,26.0
+United Kingdom of Great Britain and Northern Ireland (the),All Ages,12 to 19,education,73.0,28.0
+United Kingdom of Great Britain and Northern Ireland (the),All Ages,20 or over,education,83.0,49.0
+United Kingdom of Great Britain and Northern Ireland (the),All Ages,All Education,overall,76.0,35.0
+United Kingdom of Great Britain and Northern Ireland (the),All Ages,Never Attended,education,,
+United Kingdom of Great Britain and Northern Ireland (the),Under 18,All Education,age,,
+United States of America (the),18 to 35,All Education,age,68.0,38.0
+United States of America (the),36 to 59,All Education,age,43.0,19.0
+United States of America (the),60 plus,All Education,age,50.0,28.0
+United States of America (the),All Ages,12 to 19,education,49.0,22.0
+United States of America (the),All Ages,20 or over,education,60.0,34.0
+United States of America (the),All Ages,All Education,overall,53.0,27.0
+United States of America (the),All Ages,Never Attended,education,,
+United States of America (the),All Ages,Under 12,education,,
+United States of America (the),Under 18,All Education,age,,
+Vanuatu,18 to 35,All Education,age,,
+Vanuatu,36 to 59,All Education,age,,
+Vanuatu,60 plus,All Education,age,,
+Vanuatu,All Ages,12 to 19,education,,
+Vanuatu,All Ages,20 or over,education,,
+Vanuatu,All Ages,All Education,overall,43.0,36.0
+Vanuatu,All Ages,Never Attended,education,,
+Vanuatu,All Ages,Under 12,education,,
+Vanuatu,Under 18,All Education,age,,
+Zimbabwe,18 to 35,All Education,age,68.0,56.0
+Zimbabwe,36 to 59,All Education,age,70.0,60.0
+Zimbabwe,60 plus,All Education,age,,
+Zimbabwe,All Ages,12 to 19,education,70.0,57.0
+Zimbabwe,All Ages,20 or over,education,,
+Zimbabwe,All Ages,All Education,overall,68.0,56.0
+Zimbabwe,All Ages,Never Attended,education,,
+Zimbabwe,All Ages,Under 12,education,,
+Zimbabwe,Under 18,All Education,age,,

@@ -1,0 +1,9 @@
+{
+  "rows": 45784,
+  "columns": 17,
+  "country_labels": 73,
+  "non_global_labels": 72,
+  "questions": 15,
+  "missing_pct": 20261,
+  "duplicate_keys": 0
+}

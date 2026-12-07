@@ -1,0 +1,21 @@
+question_id,metric,response
+1,awareness,Daily
+1,awareness,Weekly
+2,more_worried,More worried
+3,next_generation_worry,Extremely
+3,next_generation_worry,Very
+4,worse_weather,Worse than usual
+5,decision_impact,A lot
+6,government_performance,Very well
+6,government_performance,Somewhat well
+7,business_performance,Very well
+7,business_performance,Somewhat well
+8,government_impact,Government
+9,stronger_commitments,Strengthen
+10,rapid_transition,Very quickly
+10,rapid_transition,Somewhat quickly
+11,nature_protection,A lot
+12,weather_protection,More protection
+13,cooperation,Yes - they should work together despite their disagreements
+14,more_aid,More help
+15,more_education,More

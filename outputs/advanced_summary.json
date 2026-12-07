@@ -1,0 +1,7 @@
+{
+  "complete_countries": 72,
+  "best_k": 2,
+  "silhouette": 0.3043251936546068,
+  "pca_variance": 0.5379540490905239,
+  "metrics": 15
+}
