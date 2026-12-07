@@ -162,7 +162,80 @@ elif page=='Demographics':
 elif page=='Segmentation':
     d=read('country_clusters.csv'); d['cluster']=d.cluster.astype(str); st.plotly_chart(px.scatter(d,x='pc1',y='pc2',color='cluster',hover_name='country'),use_container_width=True); st.dataframe(read('cluster_profiles.csv')); st.dataframe(read('model_evaluation.csv')); st.caption('Exploratory clusters; predictive generalization is weak.')
 elif page=='Experiments':
-    outcome=st.selectbox('Outcome',e.outcome.unique()); d=e[e.outcome==outcome].copy(); d['plus']=d.ci_high-d.effect; d['minus']=d.effect-d.ci_low; st.plotly_chart(px.scatter(d,x='effect',y='arm',error_x='plus',error_x_minus='minus',hover_data=['holm_p','n_treatment']),use_container_width=True); st.dataframe(d); st.dataframe(read('real_experiment/missingness.csv')); st.warning('Complete-case contrasts; intervals are not multiplicity-adjusted. Differential missingness limits causal interpretation.')
+    st.title("Experiment Explorer")
+    st.caption("Compare 11 interventions with Control across four outcomes. Every estimate uses observed outcomes, not all assigned participants.")
+    labels={'SHAREcc':'Information sharing (percentage points)',
+            'WEPTcc':'Behavior task (score points)',
+            'belief':'Belief composite (score points)',
+            'policy':'Policy composite (score points)'}
+    c1,c2,c3=st.columns([2,1,1])
+    outcome=c1.selectbox('Outcome',list(labels),format_func=lambda x:labels[x])
+    only_sig=c2.checkbox('Holm p < 0.05 only',value=False)
+    ordering=c3.selectbox('Sort',["Highest difference","Lowest difference","Arm name"])
+    scale=100 if outcome=='SHAREcc' else 1
+    units='percentage points' if outcome=='SHAREcc' else 'score points'
+    d=e[e.outcome==outcome].copy()
+    d['diff']=d.effect*scale
+    d['low']=d.ci_low*scale
+    d['high']=d.ci_high*scale
+    d['lower_error']=(d['diff']-d['low']).clip(lower=0)
+    d['upper_error']=(d['high']-d['diff']).clip(lower=0)
+    if only_sig:
+        d=d[d.holm_p<0.05].copy()
+    if ordering=='Arm name':
+        d=d.sort_values('arm')
+    else:
+        d=d.sort_values('diff',ascending=(ordering=='Lowest difference'))
+    m1,m2,m3=st.columns(3)
+    m1.metric('Visible treatment arms',len(d))
+    m2.metric('Holm p < 0.05',int((d.holm_p<0.05).sum()))
+    m3.metric('Control outcome mean',f"{e[e.outcome==outcome].mean_control.iloc[0]* (100 if outcome=='SHAREcc' else 1):.2f}")
+    if d.empty:
+        st.info('No arms match the chosen filters. Clear the significant-only filter to see all arms.')
+    else:
+        forest=px.scatter(d,x='diff',y='arm',error_x='upper_error',error_x_minus='lower_error',
+                          color='diff',color_continuous_scale='RdBu',color_continuous_midpoint=0,
+                          hover_data=['holm_p','n_control','n_treatment','low','high'])
+        forest.add_vline(x=0,line_dash='dash',line_color='#64748b')
+        forest.update_layout(coloraxis_showscale=False,height=max(360,45*len(d)+110),
+                             xaxis_title=f'Difference vs Control ({units})',yaxis_title=None,
+                             plot_bgcolor='rgba(0,0,0,0)',paper_bgcolor='rgba(0,0,0,0)')
+        st.plotly_chart(forest,use_container_width=True)
+        st.caption('Dots are complete-case differences. Error bars are conventional unadjusted 95% confidence intervals, not simultaneous intervals.')
+        st.dataframe(d[['arm','diff','low','high','holm_p','n_control','n_treatment']]
+                     .rename(columns={'diff':f'Difference ({units})','low':'95% CI lower',
+                                      'high':'95% CI upper','holm_p':'Holm adjusted p',
+                                      'n_control':'Control observed n','n_treatment':'Treatment observed n'}),
+                     hide_index=True,use_container_width=True)
+        st.download_button('Download selected experiment results',d.to_csv(index=False).encode('utf-8'),
+                           file_name=f'experiment_{outcome}.csv',mime='text/csv')
+    st.divider()
+    st.subheader('Interpret one intervention')
+    arm=st.selectbox('Select an arm',sorted(e.arm.unique()),index=sorted(e.arm.unique()).index('NegativeEmotions'))
+    selected=e[(e.outcome==outcome)&(e.arm==arm)].iloc[0]
+    treatment_missing=read('real_experiment/missingness.csv').set_index('arm')
+    control_m=float(treatment_missing.loc['Control',outcome])
+    arm_m=float(treatment_missing.loc[arm,outcome])
+    p1,p2,p3=st.columns(3)
+    p1.metric('Observed difference',f"{selected.effect*scale:+.2f} {('pp' if outcome=='SHAREcc' else 'pts')}")
+    p2.metric('Holm-adjusted p',f"{selected.holm_p:.3g}")
+    p3.metric('Missingness gap',f"{(arm_m-control_m)*100:+.2f} pp")
+    st.write(f"**{arm}** vs Control: observed mean {selected.mean_treatment*scale:.2f} versus "
+             f"{selected.mean_control*scale:.2f}, a difference of {selected.effect*scale:+.2f} {units}.")
+    if selected.holm_p<0.05:
+        st.success('The difference meets the adjusted p < 0.05 threshold in this exploratory analysis. This does not prove an all-participant causal effect.')
+    else:
+        st.info('The adjusted p-value does not meet the 0.05 threshold. This is not proof of no effect.')
+    st.subheader('Outcome missingness by arm')
+    missing_view=treatment_missing[[outcome]].reset_index().rename(columns={outcome:'Missing share'})
+    missing_view['Missing (%)']=missing_view['Missing share']*100
+    missing_view=missing_view.sort_values('Missing (%)')
+    st.plotly_chart(px.bar(missing_view,x='Missing (%)',y='arm',orientation='h',
+                           color='arm',color_discrete_sequence=['#118a94']),
+                    use_container_width=True)
+    st.warning('Interpretation: arm-specific missingness may bias complete-case differences. Randomization rules and outcome scoring need protocol-level verification. Holm correction applies to p-values; the displayed CIs are not multiplicity-adjusted.')
+    with st.expander('Interview note · how to discuss significance'):
+        st.write('Explain the estimand (observed-case mean difference), sample sizes, uncertainty, multiple comparisons and possible selection bias. Use WEPTcc as a behavioral guardrail when discussing SHAREcc results.')
 elif page=='Uplift':
     st.image(str(ROOT/'uplift/gain.png')); st.dataframe(read('uplift/evaluation.csv')); st.dataframe(read('uplift/sensitivity.csv')); st.warning('Observed-case ranking, not validated individual causal effects.')
 elif page=='Strategy simulator':
@@ -172,21 +245,63 @@ elif page=='Strategy simulator':
 
 elif page=='AI Data Analyst':
     from ai_analyst import local_sql, llm_sql, execute, report, NOTE, schema
-    st.subheader('AI Data Analyst')
-    mode=st.radio('Mode',['Local templates','LLM Text-to-SQL'])
-    st.caption('Local mode uses predefined query templates, not a language model. LLM mode sends your question and aggregate schema to OpenAI.')
-    model=st.text_input('API model',value='gpt-4o-mini') if mode!='Local templates' else ''
-    q=st.text_input('Question',value='Which strategies improve sharing?')
-    if st.button('Analyze'):
+    st.title('AI Data Analyst')
+    st.caption('Ask a question, inspect the read-only SQL and explore evidence from the published aggregate tables.')
+    st.info('Start with Local templates: it works without an API key and uses deterministic query patterns. LLM Text-to-SQL is optional and has not been independently verified in this live environment.')
+    examples={
+        'Sharing intervention ranking':'Which strategies improve sharing?',
+        'Behavioral outcome ranking':'Compare behavior outcomes',
+        'Missing data by arm':'Show missingness by experiment arm',
+        'Top countries for energy transition':'Show energy transition leaders',
+        'Age-group differences':'Show age gap',
+        'Uplift model evaluation':'Show uplift evaluation',
+        'Missing-outcome sensitivity':'Show sensitivity bounds',
+        'Metric definitions':'Show metrics',
+        'Custom question':''
+    }
+    ex=st.selectbox('Try an example question',list(examples))
+    mode=st.radio('Query mode',['Local templates','LLM Text-to-SQL'],horizontal=True)
+    if mode=='LLM Text-to-SQL':
+        st.warning('Only schema and the written question are sent to an external model. An OPENAI_API_KEY must be configured by the site owner. API usage may incur costs.')
+        model=st.text_input('API model',value='gpt-4o-mini')
+    else:
+        model=''
+    q=st.text_input('Analysis question',value=examples[ex],key=f'ai_q_{ex}')
+    if st.button('Run analysis',type='primary'):
         try:
             sql=local_sql(q) if mode=='Local templates' else llm_sql(q,model)
-            df=execute(sql); st.code(sql,language='sql'); st.dataframe(df)
-            if len(df.columns)>1 and len(df)<=30 and pd.api.types.is_numeric_dtype(df.iloc[:,1]):
-                st.plotly_chart(px.bar(df,x=df.columns[0],y=df.columns[1]),use_container_width=True)
-            st.download_button('Download evidence report',report(df),'analysis.txt')
-        except Exception as exc: st.error(str(exc))
+            df=execute(sql)
+            st.session_state['ai_last_run']={'sql':sql,'frame':df,'question':q}
+        except Exception as exc:
+            st.error(f'Query could not be completed: {exc}')
+            st.session_state.pop('ai_last_run',None)
+    run=st.session_state.get('ai_last_run')
+    if run is not None:
+        st.divider()
+        st.subheader('Query evidence')
+        st.caption('This is the actual SQL used to retrieve the results. Validate the selected metric before interpreting it.')
+        st.code(run['sql'],language='sql')
+        df=run['frame']
+        st.metric('Rows returned',len(df))
+        st.dataframe(df,use_container_width=True,hide_index=True)
+        if len(df)>0 and len(df.columns)>1 and len(df)<=30 and pd.api.types.is_numeric_dtype(df.iloc[:,1]):
+            plot_data=df.copy()
+            y_name=df.columns[1]
+            if "FROM effects" in run['sql'] and y_name=='effect':
+                plot_data[y_name]=plot_data[y_name]*(100 if "SHAREcc" in run['sql'] else 1)
+                y_label='Effect difference (pp)' if "SHAREcc" in run['sql'] else 'Task score difference'
+            else:
+                y_label=y_name
+            fig=px.bar(plot_data,x=plot_data.columns[0],y=y_name,
+                       labels={y_name:y_label},color_discrete_sequence=['#118a94'])
+            fig.update_layout(plot_bgcolor='rgba(0,0,0,0)',paper_bgcolor='rgba(0,0,0,0)')
+            st.plotly_chart(fig,use_container_width=True)
+        st.download_button('Download evidence report',report(df),file_name='analysis_evidence.txt',
+                           mime='text/plain')
     st.warning(NOTE)
-    with st.expander('Available data schema'): st.code(schema())
+    with st.expander('Available data schema and limitations'):
+        st.code(schema())
+        st.write('Local mode is keyword-to-SQL, not generative AI. The external model produces SQL for read-only aggregate tables and must be checked for relevance, validity and accuracy.')
 
 else:
     from evidence import analyze
