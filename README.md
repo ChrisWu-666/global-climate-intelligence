@@ -1,34 +1,14 @@
 # Global Climate Intelligence
 
-**An end-to-end data analytics portfolio project** combining international climate survey analytics, randomized experiment evaluation, exploratory uplift modeling, interactive BI dashboards, and a read-only SQL analysis assistant.
+**Real-data climate analytics, A/B/n evaluation, exploratory uplift modeling and BI tools.**
 
-> **Release status:** Repository initialized. The full V8 source package has been prepared separately and has **not yet been pushed to this repository**. This README will be updated when the project files and deployment are verified.
+> **Publication status: PARTIAL UPLOAD.** The repository currently contains its README, deployment configuration, strategy utility, a strategy test and supporting documents. The complete runnable source and aggregate outputs are in the separately prepared, public-upload ZIP. **Do not run the Dockerfile or tests from this partial repository and assume the project is complete.**
 
-## Project overview
+## Complete project package
 
-Two **independent datasets** are analyzed, not merged at the respondent level:
+A separate `global-climate-intelligence-github-ready.zip` archive has been prepared for upload through GitHub's **Add file → Upload files** interface **after extracting it locally**. Add the archive's *contents*, not the ZIP itself. It contains the app, analysis modules, tests, SQL, aggregate example outputs and documentation. It excludes the raw UNDP workbook, participant-level experimental data, local SQLite database, Python bytecode and secrets. Aggregated data redistribution terms still require review.
 
-- **UNDP People's Climate Vote 2024**: country-level survey estimates used for 15 descriptive KPIs, demographic comparisons, country segmentation, and predictive-model experiments.
-- **International Climate Psychology Collaboration intervention study**: experimental treatment arms used for exploratory A/B/n comparisons, missing-outcome diagnostics, and T- and S-learner uplift ranking.
-
-### Analysis modules
-1. ETL, quality checks, SQL-based metrics and 15 country-level KPIs
-2. Cross-country demographics, uncertainty intervals and clustering
-3. A/B/n treatment-versus-control comparisons and Holm adjustment
-4. Differential outcome missingness and worst-case sensitivity bounds
-5. Exploratory T/S uplift ranking (not validated individualized causal effects)
-6. Streamlit/Plotly dashboards and hypothetical strategy simulator
-7. Read-only Text-to-SQL interface, curated knowledge retrieval and multi-query evidence workflow
-
-## Methodological caveats
-
-- Country survey percentages are aggregated and are **not individual respondent observations**. Unweighted country means are not population estimates.
-- Experimental effects are currently **complete-case contrasts**; differential missingness prevents simple causal rollout conclusions.
-- Belief and policy composites use exploratory, analyst-defined scoring thresholds that have not been verified against the original paper's scoring protocol.
-- The uplift ranking is exploratory. It is **not** independently validated CATE or causal AUUC.
-- Budget and reach scenarios are hypothetical, not measured business outcomes.
-
-## Local setup (after full source is published)
+Once the full files have been uploaded, run:
 
 ```bash
 pip install -r requirements.txt
@@ -36,17 +16,25 @@ python -m unittest discover -s tests -v
 streamlit run app/streamlit_app.py
 ```
 
-The full source bundle includes Docker configuration and GitHub Actions test configuration. Its browser deployment, Docker build, and external LLM API integration have not yet been verified.
+The local V8 source bundle passed 18 tests with its local database present. The public-source archive deliberately excludes the database, so one database integrity test will be skipped until it is rebuilt from the licensed original workbook. A live deployment and external LLM API calls have not been verified.
 
-## Data privacy & reproducibility
+## Project scope
 
-Raw participant-level data, API keys, local databases and source spreadsheets with unverified redistribution permissions must **not** be committed. Only aggregate-derived artifacts may be considered for publication, subject to source licensing verification.
+Two **independent** sources are analyzed; their records are never matched or joined at the participant level:
 
-Original sources:
-- [UNDP People's Climate Vote](https://peoplesclimate.vote/data-center)
-- [Zenodo international climate intervention data](https://zenodo.org/records/10345806)
-- [Scientific Data descriptor](https://www.nature.com/articles/s41597-024-03865-1)
+1. [UNDP People's Climate Vote 2024](https://peoplesclimate.vote/data-center): aggregate climate attitude percentages, 15 metrics, cross-country demographic contrasts and K-Means country segmentation.
+2. [International Climate Psychology Collaboration intervention study](https://zenodo.org/records/10345806): exploratory comparisons of 11 intervention arms against control, correction for multiple testing, outcome missingness assessment and T/S uplift ranking.
 
-## Portfolio context
+Modules in the **complete local bundle** include data ETL, SQL metrics, EDA and statistical testing, experimental comparisons, missing-outcome sensitivity, strategy simulation, Streamlit/Plotly visualization, read-only Text-to-SQL and deterministic multi-query evidence retrieval.
 
-Independent portfolio work, separate from any assessed coursework. Descriptive results, observational experiment comparisons, and hypothetical scenarios are labeled separately to avoid overstated claims.
+## Interpretation and publication cautions
+
+- UNDP percentages are aggregate estimates; country averages are unweighted and **not population means**.
+- Complete-case experimental contrasts may suffer selection bias where outcomes are missing at different rates by arm; results must **not** be described as validated causal effects.
+- Belief and policy composites use exploratory analyst-defined scoring, not yet reconciled to the study's original scoring protocol.
+- T/S learners are exploratory. Gain-area estimates are **not** validated causal AUUC or CATE.
+- Budget and conversion scenarios are hypothetical business analogies, **not measured commercial performance**.
+- Docker/Streamlit browser verification, production-grade AI integration, a native Tableau workbook and CI verification are still pending.
+- Raw research files and credentials must never be committed without appropriate permissions.
+
+Independent portfolio project, not a coursework submission.
