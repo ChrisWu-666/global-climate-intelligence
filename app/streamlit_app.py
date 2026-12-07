@@ -46,6 +46,30 @@ if page=='Project Guide':
     c.metric("Intervention arms",d_share.arm.nunique())
     d.metric("Experimental contrasts",len(e))
     st.divider()
+    st.subheader("Key findings · A strategy is more than one metric")
+    st.caption("Illustrative contrast: NegativeEmotions vs Control, among participants with observed outcomes.")
+    share_row=e[(e.outcome=='SHAREcc') & (e.arm=='NegativeEmotions')].iloc[0]
+    behavior_row=e[(e.outcome=='WEPTcc') & (e.arm=='NegativeEmotions')].iloc[0]
+    missing=read('real_experiment/missingness.csv')
+    control_missing=float(missing.loc[missing.arm=='Control','SHAREcc'].iloc[0])
+    treatment_missing=float(missing.loc[missing.arm=='NegativeEmotions','SHAREcc'].iloc[0])
+    k1,k2,k3=st.columns(3)
+    k1.metric("Sharing rate difference",f"{share_row.effect*100:+.2f} pp",
+              help="Difference between observed treatment and control sharing rates; not the all-assigned causal effect.")
+    k2.metric("Behavior task score difference",f"{behavior_row.effect:+.2f} points",
+              help="The outcome WEPTcc is a task score, not a conversion rate.")
+    k3.metric("Sharing outcome missing",f"{treatment_missing*100:.1f}%",
+              delta=f"{(treatment_missing-control_missing)*100:+.1f} pp vs control",delta_color="inverse")
+    st.info("**Decision insight:** More observed sharing does not automatically imply better behavioral outcomes. Before choosing a strategy, check the behavior guardrail and examine differential missingness.")
+    with st.expander("See data definition and statistical caveats",expanded=False):
+        st.markdown(
+            "**SHAREcc:** binary sharing outcome, measured as a rate among non-missing observations.  "
+            "**WEPTcc:** behavioral-task score, compared in raw score points.  "
+            "**Missingness:** percentages shown are fractions of records without SHAREcc.  "
+            "Effects are complete-case comparisons and could be biased by differential missingness; "
+            "the confidence intervals on the Experiments page are not adjusted for multiple comparisons."
+        )
+    st.divider()
     left,right=st.columns([1.65,1])
     with left:
         st.subheader("Experiment snapshot")
@@ -84,6 +108,50 @@ if page=='Project Guide':
             st.session_state['jump_to']='AI Data Analyst'
             st.rerun()
     st.caption("Business-cost assumptions in the simulator are hypothetical. This is an independent portfolio, not a deployed intervention.")
+    st.divider()
+    info_tab,architecture_tab,tour_tab=st.tabs(["How to read this project","Technology & data flow","5-minute demo route"])
+    with info_tab:
+        st.markdown("""
+        **Research questions**
+        - How do attitudes differ across surveyed countries and demographic groups?
+        - Which intervention arms differ from control on each measured outcome?
+        - Do sharing gains come with behavioral trade-offs or missing-data risks?
+
+        **What this portfolio demonstrates**  
+        Data cleaning and SQL modeling, descriptive statistics, uncertainty and multiplicity handling,
+        exploratory segmentation and uplift modeling, and a cautious link from metrics to decision-making.
+        """)
+    with architecture_tab:
+        st.markdown("#### Analysis architecture")
+        st.markdown("""
+        **Source A** · UNDP aggregate survey percentages → **ETL & quality checks**
+        → **SQLite KPI views** → 15 country indicators → Maps, age gaps and clustering
+
+        **Source B** · Independent randomized intervention study → **Experiment checks**
+        → treatment contrasts & missingness → exploratory uplift → Multi-metric scenario tool
+
+        **Serving layer** · Published aggregate CSVs → Streamlit + Plotly → read-only SQL assistant
+        and deterministic evidence workflow
+
+        **Engineering** · GitHub, Python tests and Render Docker deployment
+        """)
+        st.warning("The two datasets have different observation units and are never merged as matched participant records. No source participant data are sent to the LLM interface.")
+    with tour_tab:
+        st.markdown("""
+        **Suggested interview walkthrough (about five minutes)**
+
+        **1. Overview** — Pick a KPI to compare the 72 surveyed countries and explain the aggregation level.
+
+        **2. Experiments** — Select SHAREcc to review intervention differences and the Holm-adjusted p-values.
+
+        **3. Strategy simulator** — Try a hypothetical budget, then explain why WEPTcc and missingness are guardrails.
+
+        **4. AI Data Analyst** — Choose *Local templates* and ask: *Which strategies improve sharing?*
+        Verify the generated SQL and results instead of presenting the assistant as an autonomous analyst.
+
+        **5. Evidence workflow** — Compare sharing and behavior to demonstrate multi-query evidence.
+        """)
+        st.caption("The LLM Text-to-SQL option requires a configured API key; the local templates work without one.")
 elif page=='Overview':
     metric=st.selectbox('KPI',k.columns[1:]); a,b,c=st.columns(3); a.metric('Country labels',len(k)); b.metric('Available countries',k[metric].count()); c.metric('Unweighted mean',f'{k[metric].mean():.1f}%')
     st.plotly_chart(px.choropleth(k,locations='country',locationmode='country names',color=metric,hover_name='country'),use_container_width=True); st.caption('Map name matching may omit some countries; table retains all records.')
