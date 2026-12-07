@@ -1,4 +1,15 @@
-# Global Climate Intelligence — Phase 1
+# Global Climate Intelligence
+
+[**🚀 Live Demo — Open Interactive Dashboard**](https://global-climate-intelligence.onrender.com/) · [**📁 Source Code**](https://github.com/ChrisWu-666/global-climate-intelligence)
+
+**Portfolio-ready overview:** An interactive climate data analysis application featuring 15 survey KPIs, country segmentation, 11-arm experimental comparisons, exploratory uplift ranking, scenario-based strategy analysis, and a read-only AI-assisted SQL interface.
+
+**Deployment:** User-confirmed working on Render, 8 December 2026. External automated access and end-to-end functionality have not been independently verified. The free service may need to start up after inactivity.
+
+**Important interpretation:** Survey data are aggregate percentages. Experiment estimates are complete-case contrasts and may be affected by differential missingness; uplift results are exploratory, not validated individualized causal effects. Strategy costs and reach are hypothetical. LLM mode requires a separately configured API key.
+
+---
+
 Independent portfolio project using UNDP Peoples’ Climate Vote 2024 aggregate survey data (https://peoplesclimate.vote/data-center). This is not a submission for the original coursework.
 
 ## Run
